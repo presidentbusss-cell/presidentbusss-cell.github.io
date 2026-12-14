@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
-const siteUrl = process.env.SITE_URL || 'https://ahmedmohamed.dev';
+const siteUrl = process.env.SITE_URL || 'https://a-mo.me';
 const basePath = process.env.BASE_PATH || '/';
 
 export default defineConfig({
