@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+:root {
+  /* Original Ahmed Mohamed Identity: Architectural Alabaster & Klein Cobalt */
+  --ea-page: #f3f5f9;
+  --ea-paper: #e5eaf3;
+  --ea-sheet: #ffffff;
+  --ea-ink: #0a0f1d;
+  --ea-muted: #4b566d;
+  --ea-accent: #1b4dff;
+  --ea-accent-hover: #1339c9;
+  --ea-accent-2: #0f8a79;
+  --ea-hairline: rgba(10, 15, 29, 0.12);
+  --ea-border-strong: rgba(10, 15, 29, 0.32);
+  --ea-dark-band: #0a0f1d;
+  --ea-dark-band-surface: #121a2e;
+  --ea-dark-band-ink: #f0f4fc;
+  --ea-dark-band-muted: #a6b4cc;
+  --ea-dark-band-accent: #7da3ff;
+  --ea-dark-band-line: rgba(240, 244, 252, 0.14);
+  --ea-success: #0f766e;
+  --ea-error: #b91c1c;
+
+  /* Global aliases so InkButton and hero utilities render identically everywhere */
+  --color-ea-page: var(--ea-page);
+  --color-ea-accent: var(--ea-accent);
+  --color-ea-ink: var(--ea-ink);
+  --color-ea-muted: var(--ea-muted);
+  --color-ea-paper: var(--ea-paper);
+  --color-ea-sheet: var(--ea-sheet);
+
+  --font-display: "Archivo", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace;
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root[data-theme="dark"] {
+  /* Midnight Obsidian Press & Luminous Electric Cobalt */
+  --ea-page: #070b14;
+  --ea-paper: #0f1626;
+  --ea-sheet: #131c30;
+  --ea-ink: #f0f4fc;
+  --ea-muted: #98a8c4;
+  --ea-accent: #4b7bff;
+  --ea-accent-hover: #6c94ff;
+  --ea-accent-2: #2dd4bf;
+  --ea-hairline: rgba(240, 244, 252, 0.12);
+  --ea-border-strong: rgba(240, 244, 252, 0.32);
+  --ea-dark-band: #0c1221;
+  --ea-dark-band-surface: #152038;
+  --ea-dark-band-ink: #f0f4fc;
+  --ea-dark-band-muted: #a6b4cc;
+  --ea-dark-band-accent: #7da3ff;
+  --ea-dark-band-line: rgba(240, 244, 252, 0.14);
+  --ea-success: #2dd4bf;
+  --ea-error: #f87171;
+}
+
+@layer base {
+  html {
+    background-color: var(--ea-page);
+    color: var(--ea-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    color-scheme: light;
+    caret-color: var(--ea-accent);
+    scrollbar-width: thin;
+    scrollbar-color: var(--ea-border-strong) var(--ea-page);
+  }
+
+  html[data-theme="dark"] {
+    color-scheme: dark;
+  }
+
+  html[dir="rtl"] {
+    --font-display: "IBM Plex Sans Arabic", "Archivo", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "IBM Plex Sans Arabic", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--ea-page);
+    color: var(--ea-ink);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+    transition: background-color 240ms var(--ease-editorial), color 240ms var(--ease-editorial);
+  }
+
+  a {
+    text-underline-offset: 0.24em;
+    text-decoration-thickness: 1px;
+  }
+
+  input,
+  textarea,
+  select {
+    caret-color: var(--ea-accent);
+  }
+
+  ::selection {
+    background-color: var(--ea-accent);
+    color: #f3f5f9;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--ea-page);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--ea-border-strong);
+    border: 3px solid var(--ea-page);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--ea-accent);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--ea-accent);
+    outline-offset: 3px;
+  }
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-editorial-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial-mono {
+  font-family: var(--font-mono);
+}
+
+.editorial-wrap {
+  width: min(100% - 32px, 1440px);
+  margin-inline: auto;
+}
+
+@media (min-width: 640px) {
+  .editorial-wrap {
+    width: min(100% - 48px, 1440px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .editorial-wrap {
+    width: min(100% - 80px, 1440px);
+  }
+}
+
+.editorial-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+  font-weight: 900;
+  line-height: 0.99;
+  letter-spacing: -0.028em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+html[dir="rtl"] .editorial-heading {
+  font-size: clamp(1.95rem, 3.6vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+html[dir="rtl"] .ea-cta:not(.ea-cta-diagonal) .ea-cta-mark {
+  transform: scaleX(-1);
+}
+
+/* Elevation declared once: crisp architectural hairline surface (zero border+shadow ghost card) */
+.editorial-paper-sheet {
+  background-color: var(--ea-sheet);
+  border: 1px solid var(--ea-hairline);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    transition: none;
+  }
+}
