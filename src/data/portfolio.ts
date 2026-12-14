@@ -808,8 +808,8 @@ export const portfolioData: Record<Locale, PortfolioContent> = {
       submitLabel: 'Send dispatch',
       submittingLabel: 'Sending...',
       successMessage: 'Message delivered. Thank you for reaching out, I will reply shortly.',
-      fallbackSuccessMessage: 'Opening your email client with the prepared message to president.busss@gmail.com.',
-      errorMessage: 'Unable to reach the form endpoint right now. Please email president.busss@gmail.com directly.',
+      fallbackSuccessMessage: 'Opening your email client with the prepared message to ahmed@a-mo.me.',
+      errorMessage: 'Unable to reach the form endpoint right now. Please email ahmed@a-mo.me directly.',
       validationError: 'Please fill in your name, a valid email address, and a short message.',
     },
     footer: {
@@ -1420,8 +1420,8 @@ export const portfolioData: Record<Locale, PortfolioContent> = {
       submitLabel: 'إرسال الرسالة',
       submittingLabel: 'جارٍ الإرسال...',
       successMessage: 'تم إرسال رسالتك بنجاح. شكراً لتواصلك وسأرد عليك في أقرب وقت.',
-      fallbackSuccessMessage: 'جارٍ فتح تطبيق البريد الإلكتروني برسالتك الجاهزة إلى president.busss@gmail.com.',
-      errorMessage: 'تعذّر الوصول لخدمة النموذج حالياً. يمكنك المراسلة مباشرة على president.busss@gmail.com.',
+      fallbackSuccessMessage: 'جارٍ فتح تطبيق البريد الإلكتروني برسالتك الجاهزة إلى ahmed@a-mo.me.',
+      errorMessage: 'تعذّر الوصول لخدمة النموذج حالياً. يمكنك المراسلة مباشرة على ahmed@a-mo.me.',
       validationError: 'يرجى كتابة الاسم وبريد إلكتروني صحيح ورسالة قصيرة.',
     },
     footer: {

@@ -3,7 +3,7 @@ export const siteConfig = {
     en: 'Ahmed Mohamed',
     ar: 'أحمد محمد',
   },
-  email: 'president.busss@gmail.com',
+  email: 'ahmed@a-mo.me',
   location: {
     en: 'Badr City, Cairo, Egypt',
     ar: 'مدينة بدر، القاهرة، مصر',
@@ -13,8 +13,7 @@ export const siteConfig = {
     sanad: 'https://www.sanad-buc.help/',
     instagram: 'https://www.instagram.com/_i_ahmed_1_mohamed_i_',
     facebook: 'https://www.facebook.com/share/1EDifZ1AbK/',
-    // Add your GitHub profile URL once your repo is ready, e.g. 'https://github.com/your-username'
-    github: '' as string,
+    github: 'https://github.com/presidentbusss-cell',
   },
   // Paste your Pageclip site API key from GitHub Student Developer Pack to activate serverless form delivery.
   // Example: 'a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6'
